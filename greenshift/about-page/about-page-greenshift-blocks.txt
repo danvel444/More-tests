@@ -235,8 +235,8 @@
 
 <!-- wp:greenshift-blocks/element {"id":"gsbp-f02b901","type":"inner","className":"tfgr-leader","localId":"gsbp-f02b901","metadata":{"name":"John Sauer"}} -->
 <div class="tfgr-leader"><!-- wp:greenshift-blocks/element {"id":"gsbp-99a41d1","type":"inner","className":"tfgr-leader-photo","localId":"gsbp-99a41d1","metadata":{"name":"Photo"}} -->
-<div class="tfgr-leader-photo"><!-- wp:greenshift-blocks/element {"id":"gsbp-443114a","textContent":"JS","tag":"p","className":"tfgr-leader-initials","localId":"gsbp-443114a"} -->
-<p class="tfgr-leader-initials" aria-hidden="true">JS</p>
+<div class="tfgr-leader-photo"><!-- wp:greenshift-blocks/element {"id":"gsbp-443114a","tag":"img","localId":"gsbp-443114a","src":"https://thefastenergroup.com/wp-content/uploads/2026/12/tfg-headshot-john-sauer.webp","alt":"John Sauer","originalWidth":210,"originalHeight":210} -->
+<img src="https://thefastenergroup.com/wp-content/uploads/2026/12/tfg-headshot-john-sauer.webp" alt="John Sauer" width="210" height="210" loading="lazy"/>
 <!-- /wp:greenshift-blocks/element --></div>
 <!-- /wp:greenshift-blocks/element -->
 

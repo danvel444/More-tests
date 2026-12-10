@@ -14,7 +14,9 @@ TEAM_PHOTO = "https://thefastenergroup.com/wp-content/uploads/2026/02/LEADERSHIP
 # at the address WordPress gives them when uploaded in November 2026.
 HEADSHOTS = "https://thefastenergroup.com/wp-content/uploads/2026/11/"
 HAS_PHOTO = {"Lylle Kephart", "Ryan Chandler", "Brett Driver", "Ryan Deck", "Justin Servedio",
-             "Sharon Kuystermans", "Mike Rorquist"}
+             "Sharon Kuystermans", "Mike Rorquist", "John Sauer"}
+# Photos uploaded in a later month live under that month's folder.
+UPLOAD_FOLDER = {"John Sauer": "https://thefastenergroup.com/wp-content/uploads/2026/12/"}
 
 # The site's own history copy. The first paragraph is set larger as the lead.
 STORY = [
@@ -177,7 +179,7 @@ def headshot(name):
     if name not in HAS_PHOTO:
         return Block("p", text=initials(name), class_name="tfgr-leader-initials",
                      html_attrs=[("aria-hidden", "true")])
-    src = HEADSHOTS + "tfg-headshot-" + name.lower().replace(" ", "-") + ".webp"
+    src = UPLOAD_FOLDER.get(name, HEADSHOTS) + "tfg-headshot-" + name.lower().replace(" ", "-") + ".webp"
     return Block("img", json_extra={"src": src, "alt": name, "originalWidth": 210, "originalHeight": 210},
                  html_attrs=[("src", src), ("alt", name), ("width", "210"), ("height", "210"),
                              ("loading", "lazy")])
